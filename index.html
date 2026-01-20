@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO Practice</title>
+    <link href='https://cdn.boxicons.com/3.0.6/fonts/basic/boxicons.min.css' rel='stylesheet'>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="error_message"><p>Please Enter Budget Amount | More than 0</p></div>
+    <div class="container">
+        <h1>Budget App</h1>
+        <div class="budget_content">
+            <div class="ur_budget">
+            <form>
+                <label for="budget">Your Budget:</label>
+                <input type="number" placeholder="Enter Your Budget" class="budget_input">
+                <button class="btn" id="btn_budget">Calculate</button>
+            </form>
+        </div>
+        <div class="ur_expenses">
+            <form>
+                <label for="expenses">Expenses Details:</label>
+                <input type="text" placeholder="Enter Your Expenses Desc!" class="expenses_input">
+                <input type="number" placeholder="Enter Your Expenses Amount!" class="expenses_amount">
+                <button class="btn" id="btn_expenses">Add Expenses</button>
+            </form>
+        </div>
+        </div>
+        
+        <ul class="cards">
+            <li>
+                <i class='bx bx-currency-note'></i> 
+                <span class="info">
+                    <h3><span>$</span><span class="budget_card">00.0</span></h3>
+                    <p>Budget</p>
+                </span>
+            </li>
+
+            <li>
+                <i class="bx bx-credit-card"></i>
+                <span class="info">
+                    <h3><span>$</span><span class="expenses_card">00.0</span></h3>
+                    <p>Expenses</p>
+                </span>
+            </li>
+
+            <li>
+                <i class="bx bx-dollar"></i>
+                <span class="info">
+                    <h3><span>$</span><span class="balance_card">00.0</span></h3>
+                    <p>Balance</p>
+                </span>
+            </li>
+        </ul>
+
+        <!-- table content -->
+
+        <div class="table_content">
+            <h3>Budget Details</h3>
+            <div class="table_data">
+                <!-- <ul class="table_tr_content">
+                    <li>1</li>
+                    <li>Gaming Mouse</li>
+                    <li><span>$</span>700</li>
+                    <li>
+                        <button type="button" class="btn_edit">Edit</button>
+                        <button type="button" class="btn_delete">Delete</button>
+                    </li>
+                </ul> -->
+            </div>
+        </div>
+
+
+        <!-- table content -->
+
+
+    </div>    
+
+    <script src="script.js"></script>
+</body>
+</html>

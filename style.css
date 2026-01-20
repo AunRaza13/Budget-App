@@ -1,0 +1,188 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #fff;
+}
+
+.error_message {
+    color: #fff;
+    background-color: #ff3535;
+    text-align: center;
+    padding: 1rem 2rem;
+    width: max-content;
+    margin: 0 auto;
+    border-radius: 8px;
+    position: fixed;
+    inset: 13px 0 0 0;
+    height: max-content;
+    transform: translateY(-70px);
+    transition: all .3s ease-in-out;
+}
+.error_message.error{
+    transform: translateY(0);
+}
+
+.container {
+    padding: 2rem;
+    max-width: 1300px;
+    width: 100%;
+    margin: 0 auto;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px #00000030;
+    overflow: hidden;
+}
+
+.container h1 {
+    padding: 2rem 4rem;
+    text-align: center;
+    font-size: 2.5rem;
+
+}
+
+.budget_content{
+    padding: 2rem 0;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+.ur_budget form input,
+.ur_expenses form input{
+    padding: 0.4rem 1rem;
+    width: 300px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+    margin-left: 0.5rem;
+    border-radius: 8px;
+}
+.ur_budget form input::placeholder,
+.ur_expenses form input::placeholder{
+    font-size: 12px;
+}
+.ur_budget form,
+.ur_expenses form{
+    position: relative;
+}
+
+.ur_budget form input:focus,
+.ur_expenses form input:focus{
+    outline: none;
+}
+.budget_content .btn{
+    position: absolute;
+    right: 0;
+    outline: none;
+    border: none;
+    padding: 0.55rem 1rem;
+    color: #fff;
+    background-color: rgb(145, 145, 145);
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+.budget_content .btn:active{
+    transform: scale(0.98);
+}
+
+.container .cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+    grid-gap: 2rem;
+}
+.container .cards li{
+    padding: 1.8rem;
+    box-shadow: 2px 2px 5px #00000030;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    cursor: pointer;
+    transition: all .2s ease-in;
+    border-radius: 8px;
+    background-color: rgb(245, 245, 245);
+}
+.container .cards li:hover{
+    transform: translateY(-5px);
+}
+.container .cards li .bx{
+    width: 4rem;
+    height: 4rem;
+    border-radius: 10px;
+    font-size: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container .cards li:nth-child(1) .bx{
+    color: #0077ff;
+    background-color: #0057ff2b;
+}
+.container .cards li:nth-child(2) .bx{
+    color: #ffb800;
+    background-color: #ffd8004d;
+}
+.container .cards li:nth-child(3) .bx{
+    color: #138000;
+    background-color: #13800045;
+}
+.container .cards li .info h3{
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+.container .cards li .info p{
+    margin-top: 8px;
+    opacity: .7;
+}
+
+/* table content */
+
+.table_content{
+    padding: 2rem;
+    box-shadow: 2px 2px 5px #00000030;
+    margin: 1rem 0;
+    border-radius: 8px;
+}
+.table_content h3{
+    font-size: 2rem;
+    margin: 1rem 0;
+}
+.table_tr_content{
+    display: grid;
+    align-items: center;
+    list-style-type: none;
+    grid-template-columns: 1fr 50% 30% 2fr;
+    background-color: rgb(245, 245, 245);
+    padding:1rem;   
+    border-radius: 6px;
+    margin: 0.5rem 0;
+    cursor: pointer;
+}
+.table_data{
+    overflow-y:auto;
+    height: 150px;
+}
+.table_tr_content button{
+    outline: none;
+    border: none;
+    color: #fff;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.btn_edit{
+    background-color: #0077ff;
+}
+.btn_delete{
+    background-color: #ff3535;
+}
+
+
+/* table content */
